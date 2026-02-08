@@ -8,12 +8,6 @@ The e-commerce business is quite popular today. Here, you do not need to take or
 
  With the advancement in technology, it is imperative for Ebuss to grow quickly in the e-commerce market to become a major leader in the market because it has to compete with the likes of Amazon, Flipkart, etc., which are already market leaders.
 
-### Solution
-
-* github link: https://github.com/lingabalaji17/SentimentBasedProductRecommendation
-
-* Heroku (Application is Live): https://senti-product-recommendation.herokuapp.com/
-
 ### Built with
 
 * Python 3.9.7
